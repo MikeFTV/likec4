@@ -1,5 +1,14 @@
 # @likec4/mcp
 
+## 1.61.2
+
+### Patch Changes
+
+- [#3681](https://github.com/likec4/likec4/pull/3681) [`f31ed47`](https://github.com/likec4/likec4/commit/f31ed47bd06aef468ead483097dd2c85d61e0b99) Thanks [@parisni](https://github.com/parisni)! - `--read-only` for the MCP server
+  
+  `likec4 mcp --read-only` (or `likec4-mcp --read-only`) does not register the tools and prompts that write to
+  the workspace (`apply-semantic-layout`, which saves a layout snapshot), for a server shared over http.
+
 ## 1.61.1
 
 No changes in this release.
